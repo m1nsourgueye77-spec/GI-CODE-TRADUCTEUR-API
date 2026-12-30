@@ -7,6 +7,7 @@ from backend.routes.traduction import traduction_bp
 
 # Initialisation de Flask
 app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
 
 # Autoriser la communication entre le frontend et l'API
 CORS(app)
