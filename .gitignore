@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.pytest_cache/
+.coverage
+
+# Fichiers temporaires et documents de test
+requirements.txt.bak
+test_document.pdf
+test_document.docx
+
+# Sauvegardes du code source
+*.bak
+*.save
